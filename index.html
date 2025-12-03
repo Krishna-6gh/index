@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Movies</title>
+    <style>
+        body{
+            text-align: center;
+            display:flex;
+            flex-wrap: wrap;
+            gap:20px;
+            justify-content: center;
+            background-image:radial-gradient(yellow,orange,red,black);
+        }
+        .a img{
+            height:30vh ;
+            width:15vw ;
+            transition: transform 0.3s ease;
+            border-radius:20px;
+            border: 3px solid blueviolet;
+        }
+        
+        .b{
+            height: 90vh;
+            width: 50vw;
+        }
+        a img:hover{
+            transform: scale(1.1);
+        }
+        .lightbox{
+        background-color: rgba(0, 0, 0, 0.8);
+        height: 100vh;
+        width: 100vw;
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        pointer-events: none;
+        transition: 0.5s ease;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+        .lightbox:target{
+            opacity: 1;
+            pointer-events:auto;
+        }
+        .close{
+            height: 100%;
+            width: 100%;
+            position: absolute; 
+            top:0;
+            left:0;
+            
+        }
+    </style>
+</head>
+<body>
+    <a href="#img-1" class="a"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuEZ4hyHUSp2fe5zh2e6zGM0uCkOTrHCTIvA&s"></a>
+    <a href="#img-2" class="a"><img src="https://www.tallengestore.com/cdn/shop/products/Art_Poster_-_Sicario_-_Tallenge_Hollywood_Collection_210a9d5c-4bf2-4323-ae52-1f5104039449.jpg?v=1505078989" ></a>
+    <a href="#img-3" class="a"><img src="https://m.media-amazon.com/images/I/81dae9nZFBS._AC_UF894,1000_QL80_.jpg" ></a>
+    <a href="#img-4" class="a"><img src="https://substackcdn.com/image/fetch/$s_!kYcn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a586bd9-e88f-4d89-97ec-0f1e0f72a0ee_800x1184.jpeg" ></a>
+    <a href="#img-5" class="a"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPQNv72dhGVEhs0d-1Cl6z1ehnJeK96Il2LQ&s" ></a>
+    <a href="#img-6" class="a"><img src="https://m.media-amazon.com/images/I/71eHZFw+GlL._AC_UF894,1000_QL80_.jpg" ></a>
+    <a href="#img-15" class="a"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvqhMUmqrHFHh0YVOjrqwiIv78DdRku7jpfw&s" ></a>
+    <a href="#img-16" class="a"><img src="https://i.pinimg.com/1200x/fb/55/dc/fb55dc632b7a7ffbabf104b1208b27fc.jpg" ></a>
+    <a href="#img-19" class="a"><img src="https://cdn.shopify.com/s/files/1/1057/4964/files/Indiana-Jones-and-the-Last-Crusade-Vintage-Movie-Poster-Original_f5130cf8_368x.jpg?v=1745377777" ></a>
+
+    <div class="lightbox" id="img-1">
+        <a href="#" class="close"></a>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuEZ4hyHUSp2fe5zh2e6zGM0uCkOTrHCTIvA&s" class="b">
+    </div>
+    <div class="lightbox" id="img-2">
+        <a href="#" class="close"></a>
+        <img src="https://www.tallengestore.com/cdn/shop/products/Art_Poster_-_Sicario_-_Tallenge_Hollywood_Collection_210a9d5c-4bf2-4323-ae52-1f5104039449.jpg?v=1505078989" class="b">
+    </div>
+    <div class="lightbox" id="img-3">
+        <a href="#" class="close"></a>
+        <img src="https://m.media-amazon.com/images/I/81dae9nZFBS._AC_UF894,1000_QL80_.jpg" class="b">
+    </div>
+    <div class="lightbox" id="img-4">
+        <a href="#" class="close"></a>
+        <img src="https://substackcdn.com/image/fetch/$s_!kYcn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8a586bd9-e88f-4d89-97ec-0f1e0f72a0ee_800x1184.jpeg" class="b">
+    </div>
+    <div class="lightbox" id="img-5">
+        <a href="#" class="close"></a>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPQNv72dhGVEhs0d-1Cl6z1ehnJeK96Il2LQ&s" >
+     </div>
+    <div class="lightbox" id="img-6">
+        <a href="#" class="close"></a>
+        <img src="https://m.media-amazon.com/images/I/71eHZFw+GlL._AC_UF894,1000_QL80_.jpg" class="b">
+    </div>
+    </div>
+    <div class="lightbox" id="img-15">
+        <a href="#" class="close"></a>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvqhMUmqrHFHh0YVOjrqwiIv78DdRku7jpfw&s"  class="b">
+    </div>
+    <div class="lightbox" id="img-16">
+        <a href="#" class="close"></a>
+        <img src="https://i.pinimg.com/1200x/fb/55/dc/fb55dc632b7a7ffbabf104b1208b27fc.jpg" class="b">
+    </div>
+    </div>
+    <div class="lightbox" id="img-19">
+        <a href="#" class="close"></a>
+        <img src="https://cdn.shopify.com/s/files/1/1057/4964/files/Indiana-Jones-and-the-Last-Crusade-Vintage-Movie-Poster-Original_f5130cf8_368x.jpg?v=1745377777"  class="b">
+    </div>
+
+</body>
+</html>
